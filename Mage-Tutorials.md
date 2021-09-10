@@ -1,6 +1,4 @@
 
-# MAGE Tutorials
-
 ## 1,Introduction
 
 ## 2,Overview
